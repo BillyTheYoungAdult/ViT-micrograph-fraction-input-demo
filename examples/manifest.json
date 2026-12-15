@@ -249,6 +249,32 @@
    "gain": 0.1644
   },
   {
+   "uid": "Ni-WC__sem1000",
+   "dataset": "Ni-WC",
+   "dataset_name": "Ni-WC composite",
+   "image": "sem1000",
+   "group": "Ni-WC composite, SEM",
+   "set": "Ni-WC composite",
+   "height": 960,
+   "width": 1280,
+   "colour": false,
+   "phases": [
+    "matrix",
+    "carbide particle",
+    "dilution band",
+    "reprecipitated carbide"
+   ],
+   "n_phases": 4,
+   "scribble_source": "joe",
+   "gt_override": "",
+   "not_scored_px": 1290,
+   "licence": "Ni-WC metal-matrix composite SEM dataset, Zenodo 17315241, CC BY 4.0",
+   "private": false,
+   "rmiou_plain": 0.6972,
+   "rmiou_guided": 0.8605,
+   "gain": 0.1633
+  },
+  {
    "uid": "Super__spot6_180d_7",
    "dataset": "Super",
    "dataset_name": "Super (Ni superalloy)",
@@ -346,6 +372,32 @@
    "gain": 0.1323
   },
   {
+   "uid": "Ni-WC__sem700",
+   "dataset": "Ni-WC",
+   "dataset_name": "Ni-WC composite",
+   "image": "sem700",
+   "group": "Ni-WC composite, SEM",
+   "set": "Ni-WC composite",
+   "height": 800,
+   "width": 800,
+   "colour": false,
+   "phases": [
+    "matrix",
+    "carbide particle",
+    "dilution band",
+    "reprecipitated carbide"
+   ],
+   "n_phases": 4,
+   "scribble_source": "joe",
+   "gt_override": "",
+   "not_scored_px": 40001,
+   "licence": "Ni-WC metal-matrix composite SEM dataset, Zenodo 17315241, CC BY 4.0",
+   "private": false,
+   "rmiou_plain": 0.6585,
+   "rmiou_guided": 0.7878,
+   "gain": 0.1293
+  },
+  {
    "uid": "Super__spot5_180d_2",
    "dataset": "Super",
    "dataset_name": "Super (Ni superalloy)",
@@ -421,6 +473,32 @@
    "gain": 0.1102
   },
   {
+   "uid": "Ni-WC__sem800",
+   "dataset": "Ni-WC",
+   "dataset_name": "Ni-WC composite",
+   "image": "sem800",
+   "group": "Ni-WC composite, SEM",
+   "set": "Ni-WC composite",
+   "height": 960,
+   "width": 1280,
+   "colour": false,
+   "phases": [
+    "matrix",
+    "carbide particle",
+    "dilution band",
+    "reprecipitated carbide"
+   ],
+   "n_phases": 4,
+   "scribble_source": "joe",
+   "gt_override": "",
+   "not_scored_px": 0,
+   "licence": "Ni-WC metal-matrix composite SEM dataset, Zenodo 17315241, CC BY 4.0",
+   "private": false,
+   "rmiou_plain": 0.7378,
+   "rmiou_guided": 0.8412,
+   "gain": 0.1034
+  },
+  {
    "uid": "Super__me3_15kx_3kv_2",
    "dataset": "Super",
    "dataset_name": "Super (Ni superalloy)",
@@ -469,6 +547,32 @@
    "rmiou_plain": 0.2351,
    "rmiou_guided": 0.3255,
    "gain": 0.0904
+  },
+  {
+   "uid": "Ni-WC__sem600",
+   "dataset": "Ni-WC",
+   "dataset_name": "Ni-WC composite",
+   "image": "sem600",
+   "group": "Ni-WC composite, SEM",
+   "set": "Ni-WC composite",
+   "height": 960,
+   "width": 1280,
+   "colour": false,
+   "phases": [
+    "matrix",
+    "carbide particle",
+    "dilution band",
+    "reprecipitated carbide"
+   ],
+   "n_phases": 4,
+   "scribble_source": "joe",
+   "gt_override": "",
+   "not_scored_px": 0,
+   "licence": "Ni-WC metal-matrix composite SEM dataset, Zenodo 17315241, CC BY 4.0",
+   "private": false,
+   "rmiou_plain": 0.7175,
+   "rmiou_guided": 0.8009,
+   "gain": 0.0834
   },
   {
    "uid": "UHCS_tune__D_micrograph1106",
@@ -734,98 +838,6 @@
    "rmiou_plain": 0.3922,
    "rmiou_guided": 0.3866,
    "gain": -0.0056
-  },
-  {
-   "uid": "Ni-WC__sem600",
-   "dataset": "Ni-WC",
-   "dataset_name": "Ni-WC composite",
-   "image": "sem600",
-   "group": "Ni-WC composite, SEM",
-   "set": "Ni-WC composite",
-   "height": 960,
-   "width": 1280,
-   "colour": false,
-   "phases": [
-    "matrix",
-    "carbide particle",
-    "dilution band",
-    "reprecipitated carbide"
-   ],
-   "n_phases": 4,
-   "scribble_source": "joe",
-   "gt_override": "",
-   "not_scored_px": 0,
-   "licence": "Ni-WC metal-matrix composite SEM dataset, Zenodo 17315241, CC BY 4.0",
-   "private": false
-  },
-  {
-   "uid": "Ni-WC__sem700",
-   "dataset": "Ni-WC",
-   "dataset_name": "Ni-WC composite",
-   "image": "sem700",
-   "group": "Ni-WC composite, SEM",
-   "set": "Ni-WC composite",
-   "height": 800,
-   "width": 800,
-   "colour": false,
-   "phases": [
-    "matrix",
-    "carbide particle",
-    "dilution band",
-    "reprecipitated carbide"
-   ],
-   "n_phases": 4,
-   "scribble_source": "joe",
-   "gt_override": "",
-   "not_scored_px": 40001,
-   "licence": "Ni-WC metal-matrix composite SEM dataset, Zenodo 17315241, CC BY 4.0",
-   "private": false
-  },
-  {
-   "uid": "Ni-WC__sem800",
-   "dataset": "Ni-WC",
-   "dataset_name": "Ni-WC composite",
-   "image": "sem800",
-   "group": "Ni-WC composite, SEM",
-   "set": "Ni-WC composite",
-   "height": 960,
-   "width": 1280,
-   "colour": false,
-   "phases": [
-    "matrix",
-    "carbide particle",
-    "dilution band",
-    "reprecipitated carbide"
-   ],
-   "n_phases": 4,
-   "scribble_source": "joe",
-   "gt_override": "",
-   "not_scored_px": 0,
-   "licence": "Ni-WC metal-matrix composite SEM dataset, Zenodo 17315241, CC BY 4.0",
-   "private": false
-  },
-  {
-   "uid": "Ni-WC__sem1000",
-   "dataset": "Ni-WC",
-   "dataset_name": "Ni-WC composite",
-   "image": "sem1000",
-   "group": "Ni-WC composite, SEM",
-   "set": "Ni-WC composite",
-   "height": 960,
-   "width": 1280,
-   "colour": false,
-   "phases": [
-    "matrix",
-    "carbide particle",
-    "dilution band",
-    "reprecipitated carbide"
-   ],
-   "n_phases": 4,
-   "scribble_source": "joe",
-   "gt_override": "",
-   "not_scored_px": 1290,
-   "licence": "Ni-WC metal-matrix composite SEM dataset, Zenodo 17315241, CC BY 4.0",
-   "private": false
   }
  ]
 }
