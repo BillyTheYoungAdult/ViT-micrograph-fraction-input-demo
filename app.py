@@ -22,6 +22,7 @@ import base64
 import io
 import json
 import os
+import sys
 import tempfile
 import threading
 import time
@@ -873,6 +874,8 @@ def _private_paths() -> list[str]:
 
 
 def main():
+    # Print each line at once even when output goes to a pipe (Colab's "!python app.py"), so the public link shows up
+    sys.stdout.reconfigure(line_buffering=True)
     demo = build()
     pw = os.environ.get("FRACSEG_PASSWORD")
     if ON_ZEROGPU:
