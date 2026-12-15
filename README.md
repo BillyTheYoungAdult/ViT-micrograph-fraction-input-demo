@@ -25,7 +25,7 @@ This repository is the demo app. It runs in three ways, all from the same code:
 | | how | needs |
 |---|---|---|
 | Hugging Face Space | open the link (password protected) | nothing |
-| Google Colab | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/OWNER/REPO/blob/main/colab/demo.ipynb) | a Google account |
+| Google Colab | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BillyTheYoungAdult/ViT-micrograph-fraction-input-demo/blob/main/colab/demo.ipynb) | a Google account |
 | your computer | `pip install -r requirements.txt && python app.py` | Python 3.12, ~4 GB RAM |
 
 ## What you can do
